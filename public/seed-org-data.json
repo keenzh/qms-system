@@ -1,0 +1,1666 @@
+{
+  "company": {
+    "code": "GS001",
+    "name": "中建国际城市建设有限公司"
+  },
+  "divisions": [
+    {
+      "code": "BU001",
+      "name": "公司直属"
+    },
+    {
+      "code": "BU002",
+      "name": "第一事业部"
+    },
+    {
+      "code": "BU003",
+      "name": "第二事业部"
+    },
+    {
+      "code": "BU004",
+      "name": "第三事业部"
+    },
+    {
+      "code": "BU005",
+      "name": "基础设施事业部"
+    },
+    {
+      "code": "BU006",
+      "name": "低碳科技公司"
+    }
+  ],
+  "projects": [
+    {
+      "code": "BU001-01",
+      "name": "科技与设计管理部",
+      "divisionCode": "BU001"
+    },
+    {
+      "code": "BU002-01",
+      "name": "中检产业项目",
+      "divisionCode": "BU002"
+    },
+    {
+      "code": "BU002-02",
+      "name": "如意食品项目",
+      "divisionCode": "BU002"
+    },
+    {
+      "code": "BU002-03",
+      "name": "工程技术部",
+      "divisionCode": "BU002"
+    },
+    {
+      "code": "BU002-04",
+      "name": "扬州利普思项目",
+      "divisionCode": "BU002"
+    },
+    {
+      "code": "BU002-05",
+      "name": "新区一中项目",
+      "divisionCode": "BU002"
+    },
+    {
+      "code": "BU002-06",
+      "name": "昆山机器人项目",
+      "divisionCode": "BU002"
+    },
+    {
+      "code": "BU002-07",
+      "name": "机构领导",
+      "divisionCode": "BU002"
+    },
+    {
+      "code": "BU002-08",
+      "name": "狮山国际中心项目",
+      "divisionCode": "BU002"
+    },
+    {
+      "code": "BU002-09",
+      "name": "申赛项目",
+      "divisionCode": "BU002"
+    },
+    {
+      "code": "BU002-10",
+      "name": "纽威二期项目",
+      "divisionCode": "BU002"
+    },
+    {
+      "code": "BU002-11",
+      "name": "集成电路项目",
+      "divisionCode": "BU002"
+    },
+    {
+      "code": "BU003-01",
+      "name": "亨通酒店项目",
+      "divisionCode": "BU003"
+    },
+    {
+      "code": "BU003-02",
+      "name": "工程技术部",
+      "divisionCode": "BU003"
+    },
+    {
+      "code": "BU003-03",
+      "name": "常熟农贸项目",
+      "divisionCode": "BU003"
+    },
+    {
+      "code": "BU003-04",
+      "name": "平望住宅项目",
+      "divisionCode": "BU003"
+    },
+    {
+      "code": "BU003-05",
+      "name": "平望南浩花园项目",
+      "divisionCode": "BU003"
+    },
+    {
+      "code": "BU003-06",
+      "name": "张家港住宅项目",
+      "divisionCode": "BU003"
+    },
+    {
+      "code": "BU003-07",
+      "name": "按察使项目",
+      "divisionCode": "BU003"
+    },
+    {
+      "code": "BU003-08",
+      "name": "无锡住宅项目",
+      "divisionCode": "BU003"
+    },
+    {
+      "code": "BU003-09",
+      "name": "苏纶场项目",
+      "divisionCode": "BU003"
+    },
+    {
+      "code": "BU003-10",
+      "name": "阳山秀谷产业项目",
+      "divisionCode": "BU003"
+    },
+    {
+      "code": "BU003-11",
+      "name": "阳山秀谷住宅B项目",
+      "divisionCode": "BU003"
+    },
+    {
+      "code": "BU004-01",
+      "name": "G60产业园二期项目",
+      "divisionCode": "BU004"
+    },
+    {
+      "code": "BU004-02",
+      "name": "太仓南码头项目",
+      "divisionCode": "BU004"
+    },
+    {
+      "code": "BU004-03",
+      "name": "太仓和路雪项目",
+      "divisionCode": "BU004"
+    },
+    {
+      "code": "BU004-04",
+      "name": "工程技术部",
+      "divisionCode": "BU004"
+    },
+    {
+      "code": "BU004-05",
+      "name": "扩建朱棣文小学项目",
+      "divisionCode": "BU004"
+    },
+    {
+      "code": "BU004-06",
+      "name": "昆山产业园项目",
+      "divisionCode": "BU004"
+    },
+    {
+      "code": "BU004-07",
+      "name": "昆山京东路住宅项目",
+      "divisionCode": "BU004"
+    },
+    {
+      "code": "BU004-08",
+      "name": "机构领导",
+      "divisionCode": "BU004"
+    },
+    {
+      "code": "BU004-09",
+      "name": "润城住宅项目",
+      "divisionCode": "BU004"
+    },
+    {
+      "code": "BU005-01",
+      "name": "工程技术部",
+      "divisionCode": "BU005"
+    },
+    {
+      "code": "BU005-02",
+      "name": "苏州高新区光子产业园融合发展项目（浔阳江路、横三路及附属配套工程）项目",
+      "divisionCode": "BU005"
+    },
+    {
+      "code": "BU006-01",
+      "name": "***项目",
+      "divisionCode": "BU006"
+    },
+    {
+      "code": "BU006-02",
+      "name": "科技创新部",
+      "divisionCode": "BU006"
+    }
+  ],
+  "personnel": [
+    {
+      "code": "BU001-01-P01",
+      "name": "马远方",
+      "postType": "分管领导",
+      "title": "总工程师",
+      "empType": "专职",
+      "buildingArea": "",
+      "divisionCode": "BU001",
+      "projectCode": "BU001-01"
+    },
+    {
+      "code": "BU001-01-P02",
+      "name": "罗亚楠",
+      "postType": "部门负责人",
+      "title": "部门经理",
+      "empType": "专职",
+      "buildingArea": "",
+      "divisionCode": "BU001",
+      "projectCode": "BU001-01"
+    },
+    {
+      "code": "BU001-01-P03",
+      "name": "高强",
+      "postType": "技术质量管理岗",
+      "title": "业务经理",
+      "empType": "专职",
+      "buildingArea": "",
+      "divisionCode": "BU001",
+      "projectCode": "BU001-01"
+    },
+    {
+      "code": "BU001-01-P04",
+      "name": "张昆",
+      "postType": "技术质量管理岗",
+      "title": "业务经理",
+      "empType": "专职",
+      "buildingArea": "",
+      "divisionCode": "BU001",
+      "projectCode": "BU001-01"
+    },
+    {
+      "code": "BU001-01-P05",
+      "name": "李斌",
+      "postType": "技术质量管理岗",
+      "title": "项目总工",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU001",
+      "projectCode": "BU001-01"
+    },
+    {
+      "code": "BU002-01-P01",
+      "name": "郑鑫",
+      "postType": "技术质量管理岗",
+      "title": "项目总工",
+      "empType": "专职",
+      "buildingArea": "21.7万平方米",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-01"
+    },
+    {
+      "code": "BU002-01-P02",
+      "name": "马飞腾",
+      "postType": "生产管理",
+      "title": "质检员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-01"
+    },
+    {
+      "code": "BU002-01-P03",
+      "name": "刘配君",
+      "postType": "生产管理",
+      "title": "质检员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-01"
+    },
+    {
+      "code": "BU002-01-P04",
+      "name": "蔺东宇",
+      "postType": "生产管理",
+      "title": "质检员（安装）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-01"
+    },
+    {
+      "code": "BU002-01-P05",
+      "name": "宋前伟",
+      "postType": "生产管理",
+      "title": "质检员（安装）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-01"
+    },
+    {
+      "code": "BU002-02-P01",
+      "name": "刘畅",
+      "postType": "技术质量管理岗",
+      "title": "技术负责人",
+      "empType": "专职",
+      "buildingArea": "4.7万平米",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-02"
+    },
+    {
+      "code": "BU002-02-P02",
+      "name": "单浩楠",
+      "postType": "生产管理",
+      "title": "质量员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-02"
+    },
+    {
+      "code": "BU002-02-P03",
+      "name": "赵洪亮",
+      "postType": "生产管理",
+      "title": "质量员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-02"
+    },
+    {
+      "code": "BU002-02-P04",
+      "name": "曹明晖",
+      "postType": "技术质量管理岗",
+      "title": "质量员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-02"
+    },
+    {
+      "code": "BU002-02-P05",
+      "name": "吴健伟",
+      "postType": "机电管理岗",
+      "title": "质量员（安装）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-02"
+    },
+    {
+      "code": "BU002-03-P01",
+      "name": "孙志彬",
+      "postType": "技术质量管理岗",
+      "title": "业务经理",
+      "empType": "专职",
+      "buildingArea": "",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-03"
+    },
+    {
+      "code": "BU002-03-P02",
+      "name": "门孟磊",
+      "postType": "技术质量管理岗",
+      "title": "业务经理",
+      "empType": "专职",
+      "buildingArea": "",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-03"
+    },
+    {
+      "code": "BU002-04-P01",
+      "name": "田明泽",
+      "postType": "技术质量管理岗",
+      "title": "质量员（土建）",
+      "empType": "兼职",
+      "buildingArea": "3.1万平方米",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-04"
+    },
+    {
+      "code": "BU002-04-P02",
+      "name": "王蓟润",
+      "postType": "技术质量管理岗",
+      "title": "质量员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-04"
+    },
+    {
+      "code": "BU002-04-P03",
+      "name": "李玉林",
+      "postType": "生产管理",
+      "title": "质量员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-04"
+    },
+    {
+      "code": "BU002-04-P04",
+      "name": "徐长春",
+      "postType": "生产管理",
+      "title": "质量员（安装）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-04"
+    },
+    {
+      "code": "BU002-05-P01",
+      "name": "刘鹏飞",
+      "postType": "技术质量管理岗",
+      "title": "项目总工",
+      "empType": "专职",
+      "buildingArea": "0.89万平方米",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-05"
+    },
+    {
+      "code": "BU002-05-P02",
+      "name": "邓伟",
+      "postType": "技术质量管理岗",
+      "title": "质量员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-05"
+    },
+    {
+      "code": "BU002-05-P03",
+      "name": "徐密",
+      "postType": "技术质量管理岗",
+      "title": "质量员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-05"
+    },
+    {
+      "code": "BU002-05-P04",
+      "name": "陈炜伟",
+      "postType": "生产管理",
+      "title": "质量员（安装）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-05"
+    },
+    {
+      "code": "BU002-06-P01",
+      "name": "何文华",
+      "postType": "技术质量管理岗",
+      "title": "技术负责人",
+      "empType": "专职",
+      "buildingArea": "3.82万平方米",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-06"
+    },
+    {
+      "code": "BU002-06-P02",
+      "name": "秦天龙",
+      "postType": "生产管理",
+      "title": "质量员（土建）",
+      "empType": "专职",
+      "buildingArea": "",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-06"
+    },
+    {
+      "code": "BU002-06-P03",
+      "name": "张鑫",
+      "postType": "生产管理",
+      "title": "质量员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-06"
+    },
+    {
+      "code": "BU002-06-P04",
+      "name": "李刚",
+      "postType": "生产管理",
+      "title": "质量员（安装）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-06"
+    },
+    {
+      "code": "BU002-06-P05",
+      "name": "任伟儒",
+      "postType": "生产管理",
+      "title": "质量员（安装）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-06"
+    },
+    {
+      "code": "BU002-07-P01",
+      "name": "胡伟波",
+      "postType": "分管领导",
+      "title": "副总经理",
+      "empType": "专职",
+      "buildingArea": "",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-07"
+    },
+    {
+      "code": "BU002-08-P01",
+      "name": "刘峰",
+      "postType": "技术质量管理岗",
+      "title": "项目总工",
+      "empType": "专职",
+      "buildingArea": "30.23万平方米",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-08"
+    },
+    {
+      "code": "BU002-08-P02",
+      "name": "刘子铭",
+      "postType": "技术质量管理岗",
+      "title": "质量员（土建）",
+      "empType": "专职",
+      "buildingArea": "",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-08"
+    },
+    {
+      "code": "BU002-08-P03",
+      "name": "李荣耀",
+      "postType": "技术质量管理岗",
+      "title": "质量员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-08"
+    },
+    {
+      "code": "BU002-08-P04",
+      "name": "张海存",
+      "postType": "技术质量管理岗",
+      "title": "质量员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-08"
+    },
+    {
+      "code": "BU002-08-P05",
+      "name": "徐浩",
+      "postType": "生产管理",
+      "title": "质量员（安装）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-08"
+    },
+    {
+      "code": "BU002-09-P01",
+      "name": "贺延",
+      "postType": "技术质量管理岗",
+      "title": "技术负责人",
+      "empType": "专职",
+      "buildingArea": "5.13万平米",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-09"
+    },
+    {
+      "code": "BU002-09-P02",
+      "name": "周宝",
+      "postType": "机电管理岗",
+      "title": "机电经理",
+      "empType": "专职",
+      "buildingArea": "",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-09"
+    },
+    {
+      "code": "BU002-09-P03",
+      "name": "王健",
+      "postType": "生产管理",
+      "title": "质量员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-09"
+    },
+    {
+      "code": "BU002-09-P04",
+      "name": "陈建东",
+      "postType": "技术质量管理岗",
+      "title": "质量员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-09"
+    },
+    {
+      "code": "BU002-10-P01",
+      "name": "张华",
+      "postType": "技术质量管理岗",
+      "title": "技术负责人",
+      "empType": "专职",
+      "buildingArea": "2.1万平方米",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-10"
+    },
+    {
+      "code": "BU002-10-P02",
+      "name": "成伟",
+      "postType": "技术质量管理岗",
+      "title": "质量员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-10"
+    },
+    {
+      "code": "BU002-10-P03",
+      "name": "唐雨健",
+      "postType": "施工管理",
+      "title": "质量员（安装）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-10"
+    },
+    {
+      "code": "BU002-11-P01",
+      "name": "罗瑞祥",
+      "postType": "技术质量管理岗",
+      "title": "项目技术负责人",
+      "empType": "专职",
+      "buildingArea": "21.3万平方米",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-11"
+    },
+    {
+      "code": "BU002-11-P02",
+      "name": "杨彦峰",
+      "postType": "生产管理",
+      "title": "质量员（土建）",
+      "empType": "专职",
+      "buildingArea": "",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-11"
+    },
+    {
+      "code": "BU002-11-P03",
+      "name": "张祺彬",
+      "postType": "生产管理",
+      "title": "质量员（安装）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-11"
+    },
+    {
+      "code": "BU002-11-P04",
+      "name": "秦颢",
+      "postType": "生产管理",
+      "title": "质量员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-11"
+    },
+    {
+      "code": "BU002-11-P05",
+      "name": "桂秀麟",
+      "postType": "生产管理",
+      "title": "质量员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU002",
+      "projectCode": "BU002-11"
+    },
+    {
+      "code": "BU003-01-P01",
+      "name": "李祥旋",
+      "postType": "技术质量管理岗",
+      "title": "技术负责人",
+      "empType": "兼职",
+      "buildingArea": "6.23万平方米",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-01"
+    },
+    {
+      "code": "BU003-01-P02",
+      "name": "陈添",
+      "postType": "技术质量管理岗",
+      "title": "质量员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-01"
+    },
+    {
+      "code": "BU003-01-P03",
+      "name": "蔡斌",
+      "postType": "技术质量管理岗",
+      "title": "质量员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-01"
+    },
+    {
+      "code": "BU003-01-P04",
+      "name": "苗永超",
+      "postType": "生产管理",
+      "title": "质检员（安装）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-01"
+    },
+    {
+      "code": "BU003-02-P01",
+      "name": "张克辉",
+      "postType": "分管领导",
+      "title": "副总经理",
+      "empType": "专职",
+      "buildingArea": "",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-02"
+    },
+    {
+      "code": "BU003-02-P02",
+      "name": "朱桁毅",
+      "postType": "部门负责人",
+      "title": "部门经理",
+      "empType": "专职",
+      "buildingArea": "",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-02"
+    },
+    {
+      "code": "BU003-02-P03",
+      "name": "陈栋鑫",
+      "postType": "技术质量管理岗",
+      "title": "业务经理",
+      "empType": "专职",
+      "buildingArea": "",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-02"
+    },
+    {
+      "code": "BU003-02-P04",
+      "name": "梁曦",
+      "postType": "技术质量管理岗",
+      "title": "业务经理",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-02"
+    },
+    {
+      "code": "BU003-02-P05",
+      "name": "高振振",
+      "postType": "技术质量管理岗",
+      "title": "业务经理",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-02"
+    },
+    {
+      "code": "BU003-03-P01",
+      "name": "谢宁府",
+      "postType": "技术质量管理岗",
+      "title": "技术负责人",
+      "empType": "专职",
+      "buildingArea": "19.9万平方米",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-03"
+    },
+    {
+      "code": "BU003-03-P02",
+      "name": "郎建国",
+      "postType": "技术质量管理岗",
+      "title": "质量员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-03"
+    },
+    {
+      "code": "BU003-03-P03",
+      "name": "陈坤保",
+      "postType": "生产管理",
+      "title": "质量员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-03"
+    },
+    {
+      "code": "BU003-03-P04",
+      "name": "伟振康",
+      "postType": "生产管理",
+      "title": "质检员（安装）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-03"
+    },
+    {
+      "code": "BU003-03-P05",
+      "name": "任旦明",
+      "postType": "生产管理",
+      "title": "质检员（安装）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-03"
+    },
+    {
+      "code": "BU003-04-P01",
+      "name": "李祥旋",
+      "postType": "技术质量管理岗",
+      "title": "技术负责人",
+      "empType": "兼职",
+      "buildingArea": "5.89万平方米",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-04"
+    },
+    {
+      "code": "BU003-04-P02",
+      "name": "刘柱",
+      "postType": "生产管理",
+      "title": "质量员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-04"
+    },
+    {
+      "code": "BU003-04-P03",
+      "name": "杨荣硕",
+      "postType": "生产管理",
+      "title": "质量员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-04"
+    },
+    {
+      "code": "BU003-04-P04",
+      "name": "苗永超",
+      "postType": "生产管理",
+      "title": "质检员（安装）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-04"
+    },
+    {
+      "code": "BU003-05-P01",
+      "name": "朱余胜",
+      "postType": "技术质量管理岗",
+      "title": "技术负责人",
+      "empType": "专职",
+      "buildingArea": "",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-05"
+    },
+    {
+      "code": "BU003-05-P02",
+      "name": "徐超生",
+      "postType": "技术质量管理岗",
+      "title": "质量员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-05"
+    },
+    {
+      "code": "BU003-06-P01",
+      "name": "刘宁",
+      "postType": "技术质量管理岗",
+      "title": "技术负责人",
+      "empType": "专职",
+      "buildingArea": "22.75万平方米",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-06"
+    },
+    {
+      "code": "BU003-06-P02",
+      "name": "马俊杰",
+      "postType": "生产管理",
+      "title": "质量员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-06"
+    },
+    {
+      "code": "BU003-06-P03",
+      "name": "郭晋麟",
+      "postType": "生产管理",
+      "title": "质量员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-06"
+    },
+    {
+      "code": "BU003-06-P04",
+      "name": "杜若飞",
+      "postType": "技术质量管理岗",
+      "title": "质量员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-06"
+    },
+    {
+      "code": "BU003-06-P05",
+      "name": "郑庆迪",
+      "postType": "生产管理",
+      "title": "质检员（安装）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-06"
+    },
+    {
+      "code": "BU003-07-P01",
+      "name": "林夏华",
+      "postType": "技术质量管理岗",
+      "title": "技术负责人",
+      "empType": "专职",
+      "buildingArea": "2.0万平方米",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-07"
+    },
+    {
+      "code": "BU003-07-P02",
+      "name": "张清博",
+      "postType": "生产管理",
+      "title": "质量员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-07"
+    },
+    {
+      "code": "BU003-08-P01",
+      "name": "贾国财",
+      "postType": "生产管理",
+      "title": "质量员（土建）",
+      "empType": "兼职",
+      "buildingArea": "6.37万平方米",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-08"
+    },
+    {
+      "code": "BU003-08-P02",
+      "name": "张建军",
+      "postType": "生产管理",
+      "title": "质量员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-08"
+    },
+    {
+      "code": "BU003-08-P03",
+      "name": "吴宇超",
+      "postType": "生产管理",
+      "title": "质量员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-08"
+    },
+    {
+      "code": "BU003-08-P04",
+      "name": "叶桥德",
+      "postType": "生产管理",
+      "title": "质检员（安装）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-08"
+    },
+    {
+      "code": "BU003-09-P01",
+      "name": "夏建飞",
+      "postType": "技术质量管理岗",
+      "title": "技术负责人",
+      "empType": "专职",
+      "buildingArea": "11.66万平方米",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-09"
+    },
+    {
+      "code": "BU003-09-P02",
+      "name": "汪敬佩",
+      "postType": "生产管理",
+      "title": "质量员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-09"
+    },
+    {
+      "code": "BU003-09-P03",
+      "name": "龚升尧",
+      "postType": "生产管理",
+      "title": "质量员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-09"
+    },
+    {
+      "code": "BU003-09-P04",
+      "name": "黄述闯",
+      "postType": "生产管理",
+      "title": "质检员（安装）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-09"
+    },
+    {
+      "code": "BU003-10-P01",
+      "name": "李亚运",
+      "postType": "生产管理",
+      "title": "质量员（土建）",
+      "empType": "兼职",
+      "buildingArea": "53.87万平方米",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-10"
+    },
+    {
+      "code": "BU003-10-P02",
+      "name": "赵国新",
+      "postType": "生产管理",
+      "title": "质量员（安装）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-10"
+    },
+    {
+      "code": "BU003-10-P03",
+      "name": "寇涛",
+      "postType": "生产管理",
+      "title": "质量员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-10"
+    },
+    {
+      "code": "BU003-10-P04",
+      "name": "王超",
+      "postType": "生产管理",
+      "title": "质检员（安装）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-10"
+    },
+    {
+      "code": "BU003-11-P01",
+      "name": "汤义满",
+      "postType": "技术质量管理岗",
+      "title": "技术负责人",
+      "empType": "专职",
+      "buildingArea": "24.73万平方米",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-11"
+    },
+    {
+      "code": "BU003-11-P02",
+      "name": "陈诚",
+      "postType": "技术质量管理岗",
+      "title": "质量员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-11"
+    },
+    {
+      "code": "BU003-11-P03",
+      "name": "陈基",
+      "postType": "生产管理",
+      "title": "质量员（安装）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-11"
+    },
+    {
+      "code": "BU003-11-P04",
+      "name": "麻涛涛",
+      "postType": "生产管理",
+      "title": "质量员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-11"
+    },
+    {
+      "code": "BU003-11-P05",
+      "name": "孙凌寒",
+      "postType": "生产管理",
+      "title": "质检员（安装）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU003",
+      "projectCode": "BU003-11"
+    },
+    {
+      "code": "BU004-01-P01",
+      "name": "肖玉龙",
+      "postType": "技术质量管理岗",
+      "title": "技术负责人",
+      "empType": "专职",
+      "buildingArea": "11万（㎡）",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-01"
+    },
+    {
+      "code": "BU004-01-P02",
+      "name": "李志",
+      "postType": "技术质量管理岗",
+      "title": "质检员（土建）",
+      "empType": "专职",
+      "buildingArea": "",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-01"
+    },
+    {
+      "code": "BU004-01-P03",
+      "name": "邰瑞",
+      "postType": "技术质量管理岗",
+      "title": "质检员（安装）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-01"
+    },
+    {
+      "code": "BU004-01-P04",
+      "name": "王伟",
+      "postType": "技术质量管理岗",
+      "title": "质检员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-01"
+    },
+    {
+      "code": "BU004-01-P05",
+      "name": "贾力",
+      "postType": "技术质量管理岗",
+      "title": "质检员（安装）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-01"
+    },
+    {
+      "code": "BU004-02-P01",
+      "name": "孟吉哲",
+      "postType": "技术质量管理岗",
+      "title": "技术负责人",
+      "empType": "专职",
+      "buildingArea": "6.28万（㎡）",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-02"
+    },
+    {
+      "code": "BU004-02-P02",
+      "name": "董晓文",
+      "postType": "技术质量管理岗",
+      "title": "质检员（土建）",
+      "empType": "专职",
+      "buildingArea": "",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-02"
+    },
+    {
+      "code": "BU004-02-P03",
+      "name": "庄成梁",
+      "postType": "技术质量管理岗",
+      "title": "质检员（安装）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-02"
+    },
+    {
+      "code": "BU004-02-P04",
+      "name": "仲海维",
+      "postType": "技术质量管理岗",
+      "title": "质检员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-02"
+    },
+    {
+      "code": "BU004-02-P05",
+      "name": "王海波",
+      "postType": "技术质量管理岗",
+      "title": "质检员（安装）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-02"
+    },
+    {
+      "code": "BU004-03-P01",
+      "name": "石斌",
+      "postType": "技术质量管理岗",
+      "title": "技术负责人",
+      "empType": "专职",
+      "buildingArea": "6.09万（㎡）",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-03"
+    },
+    {
+      "code": "BU004-03-P02",
+      "name": "郭菁峰",
+      "postType": "技术质量管理岗",
+      "title": "质检员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-03"
+    },
+    {
+      "code": "BU004-03-P03",
+      "name": "任春元",
+      "postType": "技术质量管理岗",
+      "title": "质检员（安装）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-03"
+    },
+    {
+      "code": "BU004-03-P04",
+      "name": "毕文骏",
+      "postType": "技术质量管理岗",
+      "title": "质检员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-03"
+    },
+    {
+      "code": "BU004-03-P05",
+      "name": "林江涛",
+      "postType": "技术质量管理岗",
+      "title": "质检员（安装）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-03"
+    },
+    {
+      "code": "BU004-04-P01",
+      "name": "田亮",
+      "postType": "部门负责人",
+      "title": "部门经理",
+      "empType": "专职",
+      "buildingArea": "",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-04"
+    },
+    {
+      "code": "BU004-04-P02",
+      "name": "苏磊",
+      "postType": "技术质量管理岗",
+      "title": "业务经理",
+      "empType": "专职",
+      "buildingArea": "",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-04"
+    },
+    {
+      "code": "BU004-04-P03",
+      "name": "臧晓良",
+      "postType": "技术质量管理岗",
+      "title": "业务经理",
+      "empType": "专职",
+      "buildingArea": "",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-04"
+    },
+    {
+      "code": "BU004-05-P01",
+      "name": "李志买",
+      "postType": "技术质量管理岗",
+      "title": "技术负责人",
+      "empType": "专职",
+      "buildingArea": "3.2万（㎡）",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-05"
+    },
+    {
+      "code": "BU004-05-P02",
+      "name": "蔡金国",
+      "postType": "技术质量管理岗",
+      "title": "质检员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-05"
+    },
+    {
+      "code": "BU004-05-P03",
+      "name": "崔寒",
+      "postType": "技术质量管理岗",
+      "title": "质检员（安装）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-05"
+    },
+    {
+      "code": "BU004-05-P04",
+      "name": "黄驰",
+      "postType": "技术质量管理岗",
+      "title": "质检员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-05"
+    },
+    {
+      "code": "BU004-05-P05",
+      "name": "冯宾",
+      "postType": "技术质量管理岗",
+      "title": "质检员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-05"
+    },
+    {
+      "code": "BU004-05-P06",
+      "name": "单增",
+      "postType": "技术质量管理岗",
+      "title": "质检员（安装）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-05"
+    },
+    {
+      "code": "BU004-06-P01",
+      "name": "何平",
+      "postType": "技术质量管理岗",
+      "title": "技术负责人",
+      "empType": "专职",
+      "buildingArea": "4.46万（㎡）",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-06"
+    },
+    {
+      "code": "BU004-06-P02",
+      "name": "陈开宇",
+      "postType": "技术质量管理岗",
+      "title": "质检员（土建）",
+      "empType": "专职",
+      "buildingArea": "",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-06"
+    },
+    {
+      "code": "BU004-06-P03",
+      "name": "杜博宇",
+      "postType": "技术质量管理岗",
+      "title": "质检员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-06"
+    },
+    {
+      "code": "BU004-06-P04",
+      "name": "张桂友",
+      "postType": "技术质量管理岗",
+      "title": "质检员（安装）",
+      "empType": "专职",
+      "buildingArea": "",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-06"
+    },
+    {
+      "code": "BU004-06-P05",
+      "name": "杨浩宇",
+      "postType": "技术质量管理岗",
+      "title": "质检员（安装）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-06"
+    },
+    {
+      "code": "BU004-07-P01",
+      "name": "张博",
+      "postType": "技术质量管理岗",
+      "title": "技术负责人",
+      "empType": "专职",
+      "buildingArea": "6.59万（㎡）",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-07"
+    },
+    {
+      "code": "BU004-07-P02",
+      "name": "龙友强",
+      "postType": "技术质量管理岗",
+      "title": "质检员（土建）",
+      "empType": "专职",
+      "buildingArea": "",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-07"
+    },
+    {
+      "code": "BU004-07-P03",
+      "name": "茅伟绩",
+      "postType": "技术质量管理岗",
+      "title": "质检员（安装）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-07"
+    },
+    {
+      "code": "BU004-07-P04",
+      "name": "李发伍",
+      "postType": "技术质量管理岗",
+      "title": "质检员（安装）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-07"
+    },
+    {
+      "code": "BU004-07-P05",
+      "name": "李洪阁",
+      "postType": "技术质量管理岗",
+      "title": "质检员（安装）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-07"
+    },
+    {
+      "code": "BU004-08-P01",
+      "name": "朱金勇",
+      "postType": "分管领导",
+      "title": "副总经理",
+      "empType": "专职",
+      "buildingArea": "",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-08"
+    },
+    {
+      "code": "BU004-09-P01",
+      "name": "王佐之",
+      "postType": "技术质量管理岗",
+      "title": "技术负责人",
+      "empType": "专职",
+      "buildingArea": "15.7万（㎡）",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-09"
+    },
+    {
+      "code": "BU004-09-P02",
+      "name": "刘鹏举",
+      "postType": "技术质量管理岗",
+      "title": "质检员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-09"
+    },
+    {
+      "code": "BU004-09-P03",
+      "name": "刘世星",
+      "postType": "技术质量管理岗",
+      "title": "质检员（安装）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-09"
+    },
+    {
+      "code": "BU004-09-P04",
+      "name": "姜春雪",
+      "postType": "技术质量管理岗",
+      "title": "质检员（安装）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-09"
+    },
+    {
+      "code": "BU004-09-P05",
+      "name": "赵胜",
+      "postType": "技术质量管理岗",
+      "title": "质检员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-09"
+    },
+    {
+      "code": "BU004-09-P06",
+      "name": "付佳强",
+      "postType": "技术质量管理岗",
+      "title": "质检员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU004",
+      "projectCode": "BU004-09"
+    },
+    {
+      "code": "BU005-01-P01",
+      "name": "林盛",
+      "postType": "分管领导",
+      "title": "执行总经理",
+      "empType": "专职",
+      "buildingArea": "",
+      "divisionCode": "BU005",
+      "projectCode": "BU005-01"
+    },
+    {
+      "code": "BU005-01-P02",
+      "name": "刘文杰",
+      "postType": "部门负责人",
+      "title": "项目经理",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU005",
+      "projectCode": "BU005-01"
+    },
+    {
+      "code": "BU005-01-P03",
+      "name": "王腾",
+      "postType": "技术质量管理岗",
+      "title": "项目副经理（生产）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU005",
+      "projectCode": "BU005-01"
+    },
+    {
+      "code": "BU005-02-P01",
+      "name": "宗小雨",
+      "postType": "技术质量管理岗",
+      "title": "技术负责人",
+      "empType": "专职",
+      "buildingArea": "2.9km",
+      "divisionCode": "BU005",
+      "projectCode": "BU005-02"
+    },
+    {
+      "code": "BU005-02-P02",
+      "name": "韦成博",
+      "postType": "技术质量管理岗",
+      "title": "质检员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU005",
+      "projectCode": "BU005-02"
+    },
+    {
+      "code": "BU005-02-P03",
+      "name": "聂庆祝",
+      "postType": "技术质量管理岗",
+      "title": "质检员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU005",
+      "projectCode": "BU005-02"
+    },
+    {
+      "code": "BU005-02-P04",
+      "name": "赵殿宇",
+      "postType": "技术质量管理岗",
+      "title": "质检员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU005",
+      "projectCode": "BU005-02"
+    },
+    {
+      "code": "BU005-02-P05",
+      "name": "王鑫超",
+      "postType": "技术质量管理岗",
+      "title": "质检员（土建）",
+      "empType": "兼职",
+      "buildingArea": "",
+      "divisionCode": "BU005",
+      "projectCode": "BU005-02"
+    },
+    {
+      "code": "BU006-02-P01",
+      "name": "刘小波",
+      "postType": "部门负责人",
+      "title": "部门经理",
+      "empType": "专职",
+      "buildingArea": "",
+      "divisionCode": "BU006",
+      "projectCode": "BU006-02"
+    },
+    {
+      "code": "BU006-02-P02",
+      "name": "赵思聪",
+      "postType": "技术质量管理岗",
+      "title": "业务主办",
+      "empType": "专职",
+      "buildingArea": "",
+      "divisionCode": "BU006",
+      "projectCode": "BU006-02"
+    },
+    {
+      "code": "BU006-02-P03",
+      "name": "汪梓俊",
+      "postType": "技术质量管理岗",
+      "title": "实习生",
+      "empType": "专职",
+      "buildingArea": "",
+      "divisionCode": "BU006",
+      "projectCode": "BU006-02"
+    },
+    {
+      "code": "BU006-02-P04",
+      "name": "闫嵩杉",
+      "postType": "技术质量管理岗",
+      "title": "总工程师",
+      "empType": "专职",
+      "buildingArea": "",
+      "divisionCode": "BU006",
+      "projectCode": "BU006-02"
+    }
+  ]
+}
